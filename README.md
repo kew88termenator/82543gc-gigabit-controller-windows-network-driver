@@ -1,0 +1,1 @@
+# 82543gc-gigabit-controller-windows-network-driver
